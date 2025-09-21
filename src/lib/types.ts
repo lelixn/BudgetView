@@ -12,3 +12,9 @@ export type Expense = {
   categoryId: string;
   notes?: string;
 };
+
+export type User = {
+  id: string;
+  name: string;
+  email: string;
+};

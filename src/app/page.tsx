@@ -14,10 +14,10 @@ export default function LandingPage() {
         </Link>
         <div className="flex items-center gap-4">
           <Button variant="ghost" asChild>
-            <Link href="/dashboard">Login</Link>
+            <Link href="/login">Login</Link>
           </Button>
           <Button asChild>
-            <Link href="/dashboard">Get Started <ArrowRight className="ml-2 h-4 w-4" /></Link>
+            <Link href="/signup">Get Started <ArrowRight className="ml-2 h-4 w-4" /></Link>
           </Button>
         </div>
       </header>
@@ -32,7 +32,7 @@ export default function LandingPage() {
             </p>
             <div className="mt-8 flex justify-center gap-4">
               <Button size="lg" asChild>
-                <Link href="/dashboard">Start Tracking for Free</Link>
+                <Link href="/signup">Start Tracking for Free</Link>
               </Button>
             </div>
           </div>

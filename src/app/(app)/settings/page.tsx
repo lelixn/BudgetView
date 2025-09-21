@@ -1,9 +1,15 @@
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { ChevronRight, Palette } from "lucide-react";
+import { ChevronRight, Palette, User } from "lucide-react";
 import Link from "next/link";
 
 export default function SettingsPage() {
   const settingsLinks = [
+    {
+      href: "/settings/profile",
+      title: "Profile",
+      description: "Manage your profile information.",
+      icon: User,
+    },
     {
       href: "/settings/categories",
       title: "Categories",

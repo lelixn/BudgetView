@@ -1,4 +1,4 @@
-import type { Category, Expense } from './types';
+import type { Category, Expense, User } from './types';
 
 export const CATEGORIES: Category[] = [
   { id: 'cat-1', name: 'Groceries', icon: 'ShoppingCart' },
@@ -115,3 +115,9 @@ export let EXPENSES: Expense[] = [
     categoryId: 'cat-3',
   },
 ];
+
+export const USER: User = {
+  id: 'user-1',
+  name: 'John Doe',
+  email: 'john.doe@example.com',
+};
